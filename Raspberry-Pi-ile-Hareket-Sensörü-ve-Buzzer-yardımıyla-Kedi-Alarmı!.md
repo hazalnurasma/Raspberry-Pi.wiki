@@ -21,7 +21,7 @@
 > > > > time.sleep(1) #Buzzer 1 saniyeliğine aktif hale geldi
 > > > > GPIO.output(24, False)
 > > > > print("Evcil Hayvanınız algılandı...")
-> > > > time.sleep(5) #to avoid multiple detection
+> > > > time.sleep(2) #çoklu algılamayı önlemek için
 > > >time.sleep(0.5) #döngü gecikmesi, algılama süresinden az olmalıdır.
 
 > except:
